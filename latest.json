@@ -1,8 +1,8 @@
 {
-  "version": "1.1.8",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.8/EasyDesk-Setup-1.1.8.exe",
-  "sha256": "1EA5F7F0C9B3B0A86BB7C580EE20B12F35C0A572BE327AAA139DD250E7281F19",
-  "sizeBytes": 44738558,
-  "releasedUtc": "2026-10-14T20:56:04Z",
-  "notes": "Volume buttons move 5% at a time and always land on a multiple of 5."
+  "version": "1.1.9",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.9/EasyDesk-Setup-1.1.9.exe",
+  "sha256": "F5821FAB4F1BD9485C0E6131D81D7481F607EC0EBE4090F1A9BBE5DADFDD3371",
+  "sizeBytes": 44750652,
+  "releasedUtc": "2026-12-23T16:09:06Z",
+  "notes": "New optional bar that can replace the Windows taskbar, a Close browser button for computers with SystemCare, and a choice of where the time and date go."
 }
