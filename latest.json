@@ -1,8 +1,8 @@
 {
-  "version": "1.1.10",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.10/EasyDesk-Setup-1.1.10.exe",
-  "sha256": "D4B118D3D9C8A6CB0F3EA99937738AB574CA012615C79684B4817B95492783D5",
-  "sizeBytes": 44749969,
-  "releasedUtc": "2026-12-24T13:15:03Z",
-  "notes": "In bar-only mode, a Settings button opens a box in the middle of the screen, EasyDesk settings is always on the bar, and the Windows icons button is gone."
+  "version": "1.1.11",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.11/EasyDesk-Setup-1.1.11.exe",
+  "sha256": "D0ACB01CB8A3913D28CB28D2DBE38EE1E53E037FBE7FA48B4B11470823325E38",
+  "sizeBytes": 44756147,
+  "releasedUtc": "2026-12-24T13:52:51Z",
+  "notes": "The taskbar has its own tab in Setup. Right-click an open program to keep it on the bar. The Start button is optional, Restart and Turn off come first, and Settings is now called PC settings."
 }
