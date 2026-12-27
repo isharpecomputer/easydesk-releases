@@ -1,8 +1,8 @@
 {
-  "version": "1.1.14",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.14/EasyDesk-Setup-1.1.14.exe",
-  "sha256": "2CBAC3150E923C648B4DBC2EA2190395C6211A10A278FCF8F2443966C36E2871",
-  "sizeBytes": 44764530,
-  "releasedUtc": "2026-12-27T01:29:06Z",
-  "notes": "50 colors to choose from in Properties."
+  "version": "1.1.15",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.15/EasyDesk-Setup-1.1.15.exe",
+  "sha256": "F59AD8DEE2E171275B4B3DBD8BFEF0A1F2FA1EBCC8DBCC66C20ACE75F3D69257",
+  "sizeBytes": 44762105,
+  "releasedUtc": "2026-12-27T01:55:28Z",
+  "notes": "Names on the buttons adjust to fit."
 }
