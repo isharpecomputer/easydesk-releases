@@ -1,8 +1,8 @@
 {
-  "version": "1.1.16",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.16/EasyDesk-Setup-1.1.16.exe",
-  "sha256": "25475E2526F67CD37970C31E20BCA6CE4BA33483AEB555A35EB64A01A7F68E7F",
-  "sizeBytes": 44766757,
-  "releasedUtc": "2026-12-27T14:24:03Z",
-  "notes": "The top bar now works like the bottom bar, buttons pop out under the mouse, and several fixes."
+  "version": "1.1.17",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.17/EasyDesk-Setup-1.1.17.exe",
+  "sha256": "DF90942C004191519D6445AD0A319CF9107E9A27DFCDEAAE2A21D487DB36751A",
+  "sizeBytes": 44777607,
+  "releasedUtc": "2026-12-27T18:47:31Z",
+  "notes": "New optional Get help and Recent files buttons, and buttons bounce when they settle back."
 }
