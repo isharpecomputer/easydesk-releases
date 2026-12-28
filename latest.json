@@ -1,8 +1,8 @@
 {
-  "version": "1.1.26",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.26/EasyDesk-Setup-1.1.26.exe",
-  "sha256": "84EDB1E24671CFB935CC4BBA3C56F57FBBB93DE5B273EE69CB91E0CF224BFBDF",
-  "sizeBytes": 44863104,
-  "releasedUtc": "2026-12-28T20:21:20Z",
-  "notes": "The utility bar can be folded away, can be shown by itself without EasyDesk\u0027s desktop or taskbar, and can have a Recent files button. Clicking the weather opens a clean forecast. The backup light covers SystemCare as well as FileSafe. Right-click Ethernet or Wi-Fi to reset the network settings; hold the mouse over it to see the download speed. Recent files has a More button. Right-click All programs to close all programs. Programs that run as administrator can now be opened and closed from the bar."
+  "version": "1.1.27",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.27/EasyDesk-Setup-1.1.27.exe",
+  "sha256": "BCAFF01A1120BE33072686F6455B78A3F9320D766F8FD435F16AF71BD9E91F61",
+  "sizeBytes": 44864793,
+  "releasedUtc": "2026-12-28T20:40:08Z",
+  "notes": "Close all programs now offers to close anything that stays open, such as a frozen program, after a warning about unsaved work. A frozen program is no longer counted twice."
 }
