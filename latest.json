@@ -1,8 +1,8 @@
 {
-  "version": "1.1.22",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.22/EasyDesk-Setup-1.1.22.exe",
-  "sha256": "3BA754A979F9875C1EBAA04C3B2ABF3CFA1A152A4E73FBF216968BC5E25E260D",
-  "sizeBytes": 44787060,
-  "releasedUtc": "2026-12-28T02:22:32Z",
-  "notes": "Thinner lines around open programs."
+  "version": "1.1.23",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.23/EasyDesk-Setup-1.1.23.exe",
+  "sha256": "FDAB82828B6CEE11ED199FAEA1C5136860F3789830B53C86613DC8C5F204A1D8",
+  "sizeBytes": 44830738,
+  "releasedUtc": "2026-12-28T16:49:17Z",
+  "notes": "New optional Utility bar (off by default): volume, connection, IP address, printer status, clearing stuck print jobs, battery, Get help and PC settings."
 }
