@@ -1,8 +1,8 @@
 {
-  "version": "1.1.19",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.19/EasyDesk-Setup-1.1.19.exe",
-  "sha256": "B89567682867A9419B68DB7DC72A355EFC3469858744610165EED79813C49381",
-  "sizeBytes": 44792879,
-  "releasedUtc": "2026-12-28T01:12:45Z",
-  "notes": "Drag the buttons on the bar to where you want them, or lock them in place."
+  "version": "1.1.20",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.20/EasyDesk-Setup-1.1.20.exe",
+  "sha256": "9F40DD01B4C250D0B5C710E32A01A09B2AFF83C40AAD568EA430491AED065A64",
+  "sizeBytes": 44789936,
+  "releasedUtc": "2026-12-28T01:27:34Z",
+  "notes": "An open program is highlighted on its own button instead of showing twice."
 }
