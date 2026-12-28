@@ -1,8 +1,8 @@
 {
-  "version": "1.1.18",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.18/EasyDesk-Setup-1.1.18.exe",
-  "sha256": "047C06B388DA815F7B595776A7AC499C16EA158DC4AA51B3F0433CD1490CE5B1",
-  "sizeBytes": 44783553,
-  "releasedUtc": "2026-12-27T19:47:29Z",
-  "notes": "Get help shows your name and phone number to check, and buttons settle back smoothly."
+  "version": "1.1.19",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.19/EasyDesk-Setup-1.1.19.exe",
+  "sha256": "B89567682867A9419B68DB7DC72A355EFC3469858744610165EED79813C49381",
+  "sizeBytes": 44792879,
+  "releasedUtc": "2026-12-28T01:12:45Z",
+  "notes": "Drag the buttons on the bar to where you want them, or lock them in place."
 }
