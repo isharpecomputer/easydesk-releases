@@ -1,8 +1,8 @@
 {
-  "version": "1.1.29",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.29/EasyDesk-Setup-1.1.29.exe",
-  "sha256": "0048A75B0D1344E4987DBE59F12CEA1158198EB9C0D008E016FAD7E777F07D2F",
-  "sizeBytes": 44862431,
-  "releasedUtc": "2026-12-29T18:43:55Z",
-  "notes": "Tiles keep opening their program after it has been updated, instead of opening Documents."
+  "version": "1.1.30",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.30/EasyDesk-Setup-1.1.30.exe",
+  "sha256": "081239A7993A1DD6325ECF6E0411A675CA764D10AEE921EAF93460ACA9282EC8",
+  "sizeBytes": 44864052,
+  "releasedUtc": "2026-12-29T20:27:45Z",
+  "notes": "The utility bar has a button to turn off or restart the computer, and any item on it can be removed with a right-click."
 }
