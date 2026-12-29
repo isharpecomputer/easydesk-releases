@@ -1,8 +1,8 @@
 {
-  "version": "1.1.27",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.27/EasyDesk-Setup-1.1.27.exe",
-  "sha256": "BCAFF01A1120BE33072686F6455B78A3F9320D766F8FD435F16AF71BD9E91F61",
-  "sizeBytes": 44864793,
-  "releasedUtc": "2026-12-28T20:40:08Z",
-  "notes": "Close all programs now offers to close anything that stays open, such as a frozen program, after a warning about unsaved work. A frozen program is no longer counted twice."
+  "version": "1.1.28",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.28/EasyDesk-Setup-1.1.28.exe",
+  "sha256": "2FA0FDEE6E144B1428408C4AF6616E7BF4C113D1932D7ADC8883D251F2622D0A",
+  "sizeBytes": 44864689,
+  "releasedUtc": "2026-12-29T17:25:39Z",
+  "notes": "The utility bar can run SystemCare maintenance with one click, and right-clicking the Protection button can run a quick scan."
 }
