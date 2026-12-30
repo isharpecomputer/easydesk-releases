@@ -1,8 +1,8 @@
 {
-  "version": "1.1.32",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.32/EasyDesk-Setup-1.1.32.exe",
-  "sha256": "43CB21E3B1BF18AAB9DA27FDC76A87169F04A039165B7D771B66EA3035051B14",
-  "sizeBytes": 44867211,
-  "releasedUtc": "2026-12-30T18:35:48Z",
-  "notes": "Adds an Installs button for SystemCare\u0027s install lock: it lets in the next program only. Remove from this bar is now last in the menu."
+  "version": "1.1.33",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.33/EasyDesk-Setup-1.1.33.exe",
+  "sha256": "01EC9C03EE7E9C21404C10C78010677BF1A0959D68B740F1B2E745D10A006DE8",
+  "sizeBytes": 44873757,
+  "releasedUtc": "2026-12-30T19:44:27Z",
+  "notes": "SystemCare and PC Armor open in front of the desktop. The emergency number is shown under Get help. SystemCare shows once on the bar. New Clean browsers button for the utility bar (Setup)."
 }
