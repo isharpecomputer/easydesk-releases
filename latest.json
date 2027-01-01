@@ -1,8 +1,8 @@
 {
-  "version": "1.1.36",
-  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.36/EasyDesk-Setup-1.1.36.exe",
-  "sha256": "F170B993BBEB494BFA07F783181BE9440E964D9EBE4688CA01C936CECF0802C1",
-  "sizeBytes": 44925880,
-  "releasedUtc": "2027-01-01T15:21:04Z",
-  "notes": "The time and date now open your calendar, and there is a Calendar button too. Choose which calendar in EasyDesk settings: Google Calendar, the Outlook website, the calendar app on this computer, or the small Windows calendar. EasyDesk is now signed by iSharpe Computer Solutions, so Windows can tell who made it."
+  "version": "1.1.37",
+  "installerUrl": "https://github.com/isharpecomputer/easydesk-releases/releases/download/v1.1.37/EasyDesk-Setup-1.1.37.exe",
+  "sha256": "452E75D559591EBC3A384E45D469A4891308B0E6F99D02C9FDC579244C8C0D32",
+  "sizeBytes": 45179840,
+  "releasedUtc": "2027-01-01T20:43:00Z",
+  "notes": "Right-click the time and date to add an event to your calendar. Connect to Google Calendar the same way, and today\u0027s events show in a small box by the date. Right-clicking no longer opens the small Windows calendar."
 }
